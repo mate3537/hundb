@@ -10,3 +10,5 @@
 * **Weekly Trending:** Stay up to date with the most popular titles of the week.
 * **Personal Watchlist & Logging:** Create an account to save and manage the movies and series you have watched.
 * **Detailed Watch-Time Statistics:** Track your total viewing time broken down by hours, days, and months, along with a percentage split between movies and series.
+
+<img width="1280" height="640" alt="image" src="https://github.com/user-attachments/assets/fca16472-fe01-4220-987e-708561892578" />
