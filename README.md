@@ -1,2 +1,11 @@
 # hundb
-Hundb is a Hungarian web app for discovering movies, TV series, creators, and studios. Explore weekly trending titles, filter and sort search results by popularity or release date, and register an account to log what you have watched. Registered users can also view detailed personal watch-time statistics broken down by hours, days, and months.
+
+Hundb is a Hungarian-language web application for discovering movies, TV series, creators, and production studios, while keeping track of your personal viewing habits.
+Live Demo: https://hundb.netlify.app/
+
+Key Features
+
+• Comprehensive Search & Filtering: Search across movies, TV series, creators, and studios, with filters for content type and sorting by popularity or release date.
+• Weekly Trending: Stay up to date with the most popular titles of the week.
+• Personal Watchlist & Logging: Create an account to save and manage the movies and series you have watched.
+• Detailed Watch-Time Statistics: Track your total viewing time broken down by hours, days, and months, along with a percentage split between movies and series.
