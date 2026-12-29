@@ -1,6 +1,6 @@
 # Hundb
 
-**Hundb** is a Hungarian-language web application for discovering movies, TV series, creators, and production studios, while keeping track of your personal viewing habits.
+**Hundb** is a Hungarian language web application for discovering movies, TV series, creators, and production studios, while keeping track of your personal viewing habits.
 
 **Live Demo:** [Link :)](https://hundb.netlify.app/)
 
